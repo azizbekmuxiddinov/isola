@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E9ECEB">
+<title>ISOLA: мебель, панели и двери под объект, Ташкент</title>
+<meta name="description" content="Портфолио ISOLA: стойки рецепции, стеновые панели, мебель и двери для бизнеса. Собственный цех в Ташкенте.">
+<meta property="og:title" content="ISOLA: мебель, панели и двери под объект">
+<meta property="og:description" content="Реализованные объекты и бриф на проект. Собственный цех в Ташкенте.">
+<meta property="og:image" content="https://azizbekmuxiddinov.github.io/isola/img/og.jpg">
+<link rel="icon" href="img/tree.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
+</head>
+<body>
+<a class="skip" href="#brief" data-i="skip">Сразу к брифу</a>
+
+<header class="top">
+  <a class="logo" href="#main" data-ia="aria-label:logo" aria-label="ISOLA, в начало"><img src="img/tree.png" alt="" width="118" height="127"><span>ISOLA</span></a>
+  <a class="top-tel" href="tel:+998712000715">+998 71 200 07 15</a>
+  <div class="lang" role="group" data-ia="aria-label:lang" aria-label="Язык">
+    <button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button>
+    <button type="button" data-lang="uz" lang="uz" aria-label="O‘zbekcha">UZ</button>
+  </div>
+  <a class="btn top-cta" href="#brief" ><span class="lg" data-i="ctaShort">Описать проект</span><span class="sm" data-i="ctaMin">Бриф</span></a>
+</header>
+
+<main id="main">
+  <section class="intro" aria-labelledby="h1">
+    <h1 id="h1" data-i="h1">Мебель, панели и двери под ваш объект</h1>
+    <p data-i="lead">Проектируем и делаем в собственном цеху в Ташкенте. Каждый фасад ниже открывает один объект.</p>
+  </section>
+
+  <section class="work" data-ia="aria-label:workLabel" aria-label="Объекты">
+    <div class="filter" id="filter" role="group" data-ia="aria-label:filterLabel" aria-label="Тип помещения"></div>
+    <div class="wall" id="wall"></div>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </section>
+
+  <section class="clients" aria-labelledby="h-cl">
+    <div class="side">
+      <h2 id="h-cl" data-i="clH">Для кого делали</h2>
+      <p data-i="clP">Компании из наших публикаций. Где есть фото объекта, строка открывает его.</p>
+    </div>
+    <ul id="clients"></ul>
+  </section>
+
+  <section class="mat" aria-labelledby="h-mat">
+    <h2 id="h-mat" data-i="matH">Материал вблизи</h2>
+    <div class="boards" id="boards"></div>
+    <dl class="brands">
+      <div><dt data-i="plates">Плиты</dt><dd>Egger, Kronospan, Cleaf</dd></div>
+      <div><dt data-i="fit">Фурнитура</dt><dd>Blum, Hettich, Häfele, Salice, GTV, Italiana Ferramenta, HIGOLD</dd></div>
+    </dl>
+    <p class="src" data-i="brandSrc">Марки указаны по публикации от декабря 2026. Что подойдёт вашему объекту, решают на этапе расчёта.</p>
+  </section>
+
+  <section class="how" aria-labelledby="h-how">
+    <h2 id="h-how" data-i="howH">От чертежа до монтажа</h2>
+    <ol id="steps"></ol>
+    <p class="src" data-i="howSrc">Работаем по договору. Замер, дизайн-проект и установка бесплатно, по публикации от февраля 2025. Условия для своего объекта уточните в переписке.</p>
+  </section>
+
+  <section class="brief" id="brief" aria-labelledby="h-br">
+    <div class="brief-head">
+      <h2 id="h-br" data-i="brH">Бриф на проект</h2>
+      <p data-i="brP">Отметьте, что знаете. Ответы сложатся в готовое сообщение для @isolauz.</p>
+    </div>
+    <form id="form" novalidate>
+      <fieldset id="f-type"><legend data-i="qType">Тип объекта</legend><div class="opts" data-name="type" data-kind="radio"></div><p class="err" hidden></p></fieldset>
+      <fieldset id="f-need"><legend data-i="qNeed">Что нужно изготовить</legend><div class="opts" data-name="need" data-kind="checkbox"></div><p class="err" hidden></p></fieldset>
+      <fieldset><legend data-i="qStage">На какой стадии проект</legend><div class="opts" data-name="stage" data-kind="radio"></div></fieldset>
+      <fieldset><legend data-i="qTime">Когда нужен монтаж</legend><div class="opts" data-name="time" data-kind="radio"></div></fieldset>
+      <div class="pair">
+        <label><span data-i="qArea">Площадь, м²</span><input id="area" name="area" inputmode="numeric" autocomplete="off" maxlength="7" data-ia="placeholder:phArea" placeholder="Например, 240"></label>
+        <label><span data-i="qPlace">Город или район</span><input id="place" name="place" autocomplete="off" maxlength="80" data-ia="placeholder:phPlace" placeholder="Ташкент, Юнусабад"></label>
+      </div>
+      <label><span data-i="qName">Имя и компания</span><input id="who" name="who" autocomplete="name" maxlength="100" data-ia="placeholder:phName" placeholder="Как к вам обращаться"></label>
+      <label><span data-i="qNote">Комментарий</span><textarea id="note" name="note" rows="3" maxlength="600" data-ia="placeholder:phNote" placeholder="Размеры, материалы, особые условия"></textarea></label>
+    </form>
+    <aside class="sheet" data-ia="aria-label:sheetLabel" aria-label="Готовое сообщение">
+      <div class="paper">
+        <table><caption><span data-i="sheetT">Бриф для ISOLA</span></caption><tbody id="sheet"></tbody></table>
+      </div>
+      <button type="button" class="btn big" id="send" data-i="send">Открыть сообщение в Telegram</button>
+      <div class="alt">
+        <button type="button" class="btn line" id="copy" data-i="copy">Скопировать текст</button>
+        <a class="btn line" href="tel:+998712000715" data-i="call">Позвонить</a>
+      </div>
+      <p class="src" data-i="privacy">Сайт ничего не сохраняет. Данные попадут только в сообщение, которое вы отправите сами.</p>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <div class="f-main">
+    <p class="f-tel"><a href="tel:+998712000715">+998 71 200 07 15</a></p>
+    <ul>
+      <li><a href="https://t.me/isolauz" data-tg>@isolauz</a><span data-i="fOrd">заказы и консультации</span></li>
+      <li><a href="https://t.me/isola_manager" data-tg>@isola_manager</a><span data-i="fMan">менеджер</span></li>
+      <li><a href="https://t.me/isola_uz" data-tg>t.me/isola_uz</a><span data-i="fCh">канал с работами</span></li>
+      <li><a href="https://www.instagram.com/isola_uz/" target="_blank" rel="noopener">Instagram</a><span>@isola_uz</span></li>
+    </ul>
+    <p data-i="fAddr">Цех находится в Ташкенте. Адрес и время визита уточните перед поездкой.</p>
+  </div>
+  <p class="demo" data-i="demo">Это демо-концепция сайта, подготовленная для ISOLA. Официальным сайтом компании она не является. Тексты и фото взяты из открытого канала t.me/isola_uz.</p>
+</footer>
+<noscript><p style="padding:20px">ISOLA: +998 71 200 07 15, t.me/isolauz</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
